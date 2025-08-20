@@ -1,0 +1,10 @@
+streamlit
+pandas
+requests
+readability-lxml
+lxml
+lxml-html-clean
+beautifulsoup4
+dnspython
+rapidfuzz
+python-dotenv

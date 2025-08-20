@@ -1,0 +1,24 @@
+company_name,domain,industry,employee_count,linkedin_url,contact_name,contact_title,contact_email,country
+MediHealth Solutions,medihealth.com,Healthcare,250,https://linkedin.com/company/medihealth,Alice Johnson,VP of Operations,alice.johnson@medihealth.com,USA
+FinEdge Analytics,finedge.io,Financial Services,80,https://linkedin.com/company/finedge,Robert Lee,Founder,robert.lee@finedge.io,Canada
+GreenTech Renewables,greentechrenew.com,Renewable Energy,120,https://linkedin.com/company/greentech,Sophie Martinez,Director of Engineering,sophie@greentechrenew.com,UK
+HealthSync AI,healthsync.ai,Healthcare IT,60,https://linkedin.com/company/healthsyncai,Michael Chen,Head of Product,michael.chen@healthsync.ai,Singapore
+AgroVision,agrovision.org,Agriculture,45,https://linkedin.com/company/agrovision,Emma Wilson,CEO,emma.wilson@agrovision.org,Australia
+SaaSify Pro,saasifypro.com,Software Development,500,https://linkedin.com/company/saasifypro,Daniel Adams,CTO,daniel.adams@saasifypro.com,USA
+BuildSmart Construction,buildsmart.co,Construction,200,https://linkedin.com/company/buildsmart,Laura Green,Project Director,laura.green@buildsmart.co,Canada
+AutoAI Systems,autoai.tech,Automotive AI,150,https://linkedin.com/company/autoai,James Carter,Lead Engineer,james.carter@autoai.tech,Germany
+EduNext Learning,edunext.org,EdTech,90,https://linkedin.com/company/edunext,Olivia Brown,Head of Curriculum,olivia.brown@edunext.org,India
+CyberShield Security,cybershield.net,Cybersecurity,300,https://linkedin.com/company/cybershield,William Scott,CISO,william.scott@cybershield.net,USA
+LogiChain,logichain.io,Logistics & Supply Chain,130,https://linkedin.com/company/logichain,Sophia Kim,Operations Manager,sophia.kim@logichain.io,South Korea
+NeuroWellness,neurowellness.ai,Mental Health,70,https://linkedin.com/company/neurowellness,David Wong,Clinical Director,david.wong@neurowellness.ai,USA
+AquaPure Technologies,aquapuretech.com,Water Treatment,55,https://linkedin.com/company/aquapure,Hannah Patel,VP of R&D,hannah.patel@aquapuretech.com,UK
+FoodChain Analytics,foodchain.io,FoodTech,100,https://linkedin.com/company/foodchain,Chris Taylor,COO,chris.taylor@foodchain.io,Netherlands
+SpaceXplore,spacexplore.org,Aerospace,400,https://linkedin.com/company/spacexplore,Amelia Davis,Mission Director,amelia.davis@spacexplore.org,USA
+RetailNext AI,retailnext.ai,Retail Analytics,85,https://linkedin.com/company/retailnext,Ethan Hall,Head of Data Science,ethan.hall@retailnext.ai,UK
+AgriSense,agrisense.io,AgriTech,60,https://linkedin.com/company/agrisense,Grace Evans,Product Manager,grace.evans@agrisense.io,Brazil
+CleanEnergy Grid,cleanenergygrid.com,Energy,250,https://linkedin.com/company/cleanenergygrid,Liam White,Chief Engineer,liam.white@cleanenergygrid.com,USA
+SmartHome Living,smarthomeliving.com,IoT & Smart Home,95,https://linkedin.com/company/smarthome,Ava Rodriguez,Head of Innovation,ava.rodriguez@smarthomeliving.com,Spain
+PharmaNext,pharmanext.org,Pharmaceuticals,220,https://linkedin.com/company/pharmanext,Noah Hernandez,VP Clinical Trials,noah.hernandez@pharmanext.org,Switzerland
+DeepVision AI,deepvision.ai,Computer Vision,140,https://linkedin.com/company/deepvisionai,Isabella Moore,AI Research Lead,isabella.moore@deepvision.ai,France
+EcoBuild Materials,ecobuild.com,Sustainable Materials,110,https://linkedin.com/company/ecobuild,Lucas Martin,Director of Sustainability,lucas.martin@ecobuild.com,Germany
+BioGenix Labs,biogenixlabs.com,Biotechnology,180,https://linkedin.com/company/biogenix,Mia Thompson,Chief Scientist,mia.thompson@biogenixlabs.com,USA

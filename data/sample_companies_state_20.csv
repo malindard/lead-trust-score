@@ -1,0 +1,21 @@
+company_name,domain,industry,country,state,contact_name,contact_title,contact_email,linkedin_url,website_url
+Acme Corp,acmecorp.com,Software,US,CA,Alice Johnson,CEO,alice@acmecorp.com,https://linkedin.com/in/alicejohnson,https://acmecorp.com
+ZenFin,zenfin.io,FinTech,US,CA,—,—,info@zenfin.io,,https://zenfin.io
+HealthPlus,healthplus.org,Healthcare,US,NY,Michael Lee,CTO,mlee@healthplus.org,https://linkedin.com/in/mlee,https://healthplus.org
+EcoBuild,ecobuild.net,Construction,US,CA,Sarah Green,Project Manager,sgreen@ecobuild.net,,https://ecobuild.net
+NextWave,nextwave.ai,AI,US,NY,Robert Kim,Head of AI,robertk@nextwave.ai,https://linkedin.com/in/robertk,https://nextwave.ai
+BrightEdu,brightedu.edu,Education,US,CA,Laura Chen,Dean,lchen@brightedu.edu,,https://brightedu.edu
+CloudWorks,cloudworks.com,Cloud,US,CA,Daniel Park,VP Sales,daniel@cloudworks.com,,https://cloudworks.com
+RetailHub,retailhub.io,Retail,US,NY,Jessica Brown,CMO,jbrown@retailhub.io,,https://retailhub.io
+MediCore,medicore.org,Healthcare,US,CA,Kevin Adams,Doctor,kadams@medicore.org,,https://medicore.org
+AutoNext,autonext.com,Automotive,US,CA,Sophia Davis,Engineer,sophia@autonext.com,,https://autonext.com
+AgriSmart,agrismart.net,Agriculture,US,NY,Tom White,Researcher,twhite@agrismart.net,,https://agrismart.net
+GreenBank,greenbank.org,Finance,US,NY,Emily Scott,Analyst,escott@greenbank.org,,https://greenbank.org
+LearnLoop,learnloop.app,EdTech,US,CA,—,—,learnloop.app@gmail.com,,https://learnloop.app
+BuildMax,buildmax.io,Construction,US,CA,Chris Evans,Engineer,cevans@buildmax.io,,https://buildmax.io
+Foodies,foodies.co,Hospitality,US,CA,Rachel Carter,Chef,rcarter@foodies.co,,https://foodies.co
+TravelPro,travelpro.com,Travel,US,NY,David Wilson,Manager,dwilson@travelpro.com,,https://travelpro.com
+RoboTech,robotech.ai,Robotics,US,CA,Andrew Hill,Engineer,ahill@robotech.ai,,https://robotech.ai
+BioGenix,biogenix.org,Biotech,US,NY,Olivia King,Research Lead,oking@biogenix.org,,https://biogenix.org
+FinNova,finnova.net,Finance,US,CA,Ethan Wright,CFO,ewright@finnova.net,,https://finnova.net
+ShopEase,shopease.io,E-commerce,US,CA,Grace Lee,Head of Ops,glee@shopease.io,,https://shopease.io
