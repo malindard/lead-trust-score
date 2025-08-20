@@ -32,6 +32,7 @@ LEAD-TRUSTSCORER/
 │   ├── email_utils.py   # Email validation (regex, MX, free/disposable/role)
 │   ├── enrich.py        # Website fetch, text extraction, industry classification
 │   ├── scorer.py        # Core Trust Score computation
+│   ├── llm.py           # Email drafter
 │
 ├── data/                # Sample CSV
 ├── .gitignore           
