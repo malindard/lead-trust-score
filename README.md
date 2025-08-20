@@ -5,13 +5,7 @@ A Streamlit web app to **prioritize B2B leads** by validating emails, enriching 
 The project was built to *"improve an existing lead scraping website"*.
 
 ## 🔍 Problem Statement
-Sales/BD teams often receive large scraped lead lists (from SaaSquatch, Apollo, Growjo, LinkedIn, etc.).  
-These lists typically contain:
-- Disposable or free mailbox emails
-- Role-based contacts instead of decision makers
-- Companies without a real website or irrelevant to ICP (Ideal Customer Profile)
-
-Manually cleaning and prioritizing these lists is slow, repetitive, and inconsistent.  
+On SaaSquatch, users receive large scraped lead lists — often hundreds of companies. To dig deeper, they need to manually pick which companies to prioritize, which is slow, repetitive, inconsistent, and prone to human bias.  
 **This tool automates the process and produces a ranked, explainable lead list.**
 
 ## ✅ What it does
